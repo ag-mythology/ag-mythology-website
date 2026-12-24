@@ -83,13 +83,85 @@ window.SITE_DATA = {
         }
     ],
 
-    // The section layout shows one featured game: the first entry.
+    // Games are shown one at a time; the arrows in the section cycle through them.
+    // Screenshots are from each game's Steam store page.
     games: [
+        {
+            title: "GrimKeep",
+            highlight: "Grim",
+            downloadText: "Get it on Steam",
+            downloadLink: "https://store.steampowered.com/app/3509380/GrimKeep/",
+            paragraphs: [
+                "A roguelite dice-builder set in a nightmare fairytale. Find items, roll your dice and optimize your " +
+                "build to fire off massive damage as you cut through the horrors of a cursed city. Resolution Games, 2026 (PC & PS5).",
+                "My role: built the dynamic item generation tool that lets designers create items that manipulate core game stats on the fly."
+            ],
+            mainImage: "Images/games/gk-1.jpg",
+            thumbnails: [
+                "Images/games/gk-2.jpg",
+                "Images/games/gk-3.jpg",
+                "Images/games/gk-4.jpg"
+            ]
+        },
+        {
+            title: "Racket Club",
+            highlight: "Club",
+            downloadText: "Get it on Steam",
+            downloadLink: "https://store.steampowered.com/app/2407910/Racket_Club/",
+            paragraphs: [
+                "A brand new racket sport built from the ground up for VR, mixing the fun of tennis and pickleball " +
+                "in a box-shaped court. Resolution Games, 2023 (Meta Quest & PC VR).",
+                "My role: tech lead. Architected networked physics and ML-driven bots, built the modular sport rules " +
+                "scripting system, and optimized the game to hold 120 FPS with up to 15 players in full-body avatars."
+            ],
+            mainImage: "Images/games/rc-1.jpg",
+            thumbnails: [
+                "Images/games/rc-2.jpg",
+                "Images/games/rc-3.jpg",
+                "Images/games/rc-4.jpg"
+            ]
+        },
+        {
+            title: "Demeo",
+            highlight: "Demeo",
+            downloadText: "Get it on Steam",
+            downloadLink: "https://store.steampowered.com/app/1484280/Demeo/",
+            paragraphs: [
+                "Resolution Games' award-winning tabletop RPG dungeon crawler. Gather your friends and battle the " +
+                "dark forces that have overtaken the world. Resolution Games, 2021 (VR, PC & consoles).",
+                "My role: contributed key features and major memory and performance optimizations that unblocked " +
+                "and stabilized the release on Meta Quest 1."
+            ],
+            mainImage: "Images/games/demeo-1.jpg",
+            thumbnails: [
+                "Images/games/demeo-2.jpg",
+                "Images/games/demeo-3.jpg",
+                "Images/games/demeo-4.jpg"
+            ]
+        },
+        {
+            title: "PraxiLabs",
+            highlight: "Praxi",
+            downloadText: "Visit PraxiLabs",
+            downloadLink: "https://praxilabs.com/",
+            paragraphs: [
+                "Interactive 3D virtual science labs where students run realistic chemistry, physics and biology " +
+                "experiments safely, on web and mobile.",
+                "My role: technical consultant (2016). Redesigned the core software architecture for high scalability " +
+                "to support dynamic 3D interactive lab scenarios."
+            ],
+            mainImage: "Images/games/praxi-1.jpg",
+            thumbnails: [
+                "Images/games/praxi-2.jpg",
+                "Images/games/praxi-3.jpg",
+                "Images/games/praxi-4.jpg"
+            ]
+        },
         {
             title: "Pen Booms",
             highlight: "Pen",          // part of the title drawn in orange
-            downloadText: "Soon",
-            downloadLink: "",          // leave empty while the game isn't out
+            downloadText: "No longer available",
+            downloadLink: "",          // leave empty when there's nothing to link to
             paragraphs: [
                 "Have U ever played PEN FIGHTING in school ? U can play online now!",
                 "When we were in school and had time between classes, we used to play SUMO... but with pens. " +

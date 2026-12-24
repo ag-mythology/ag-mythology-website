@@ -147,10 +147,39 @@
         ]);
     }
 
+    /* Prev/next arrows to cycle through data.games, wrapping around. */
+    function setupGameNav(games) {
+        var container = document.querySelector("#games-section .inner-game-container");
+        if (!container || !games.length) return;
+        var index = 0;
+        var counter = el("span", { class: "game-nav-counter" });
+
+        function show(i) {
+            index = (i + games.length) % games.length;
+            renderGame(games[index]);
+            counter.textContent = (index + 1) + " / " + games.length;
+        }
+
+        if (games.length > 1) {
+            container.appendChild(el("div", { class: "game-nav" },
+                el("button", { type: "button", class: "game-nav-btn", "data-dir": "-1", "aria-label": "Previous game" },
+                    img("Images/arrow-left.png", null, "")),
+                counter,
+                el("button", { type: "button", class: "game-nav-btn", "data-dir": "1", "aria-label": "Next game" },
+                    img("Images/arrow-right.png", null, ""))
+            ));
+            container.addEventListener("click", function (e) {
+                var btn = e.target.closest(".game-nav-btn");
+                if (btn) show(index + Number(btn.getAttribute("data-dir")));
+            });
+        }
+        show(0);
+    }
+
     function render() {
         renderArtStore(data.artStore);
         renderTool((data.tools || [])[0]);
-        renderGame((data.games || [])[0]);
+        setupGameNav(data.games || []);
     }
 
     if (document.readyState === "loading") {
