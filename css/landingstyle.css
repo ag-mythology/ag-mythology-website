@@ -6,6 +6,10 @@
 html,body{
   font-size: calc(7px + 0.1vmax);
 }
+html{
+  scroll-snap-type: y mandatory;
+  scroll-behavior: smooth;
+}
 #landing-view {
   background-image: url("../Images/BG.png");
   background-repeat: no-repeat;
@@ -18,6 +22,7 @@ html,body{
 }
 section {
   min-height: 97vh;
+  scroll-snap-align: start;
 }
 a{
   user-select: none;
